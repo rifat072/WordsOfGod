@@ -21,6 +21,7 @@
 - Word-by-word meaning and transliteration in 10 languages; tap a word to hear it
 - Several translations at once, in the order you choose
 - Search by surah name or number, or jump straight to a verse such as `2:255`
+- Tafsir for any verse, from a choice of sources
 
 **Listening**
 - Gapless recitation of whole surahs from many reciters
@@ -51,7 +52,7 @@ After that it opens normally. If you prefer the Terminal, this removes the downl
 xattr -dr com.apple.quarantine /Applications/WordsOfGod.app
 ```
 
-The app runs on Apple silicon and Intel Macs with macOS 26 or later. For iPhone and iPad, build it from source with Xcode (see below).
+The app runs on Apple silicon and Intel Macs with macOS 26 or later. On the Mac, ⌘+ and ⌘− change the text size, and ⌥⌘← and ⌥⌘→ move between verses. For iPhone and iPad, build it from source with Xcode (see below).
 
 ## Requirements
 
